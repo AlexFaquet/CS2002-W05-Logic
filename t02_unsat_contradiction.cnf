@@ -1,0 +1,4 @@
+c x1 AND not x1 -> unsatisfiable
+p cnf 1 2
+1 0
+-1 0

@@ -1,0 +1,3 @@
+c Literal out of range: header says 100 vars but literal -101 appears
+p cnf 100 1
+-101 0

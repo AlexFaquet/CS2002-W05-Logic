@@ -1,0 +1,12 @@
+./DPLLMain additionalTests/t01_sat_single_literal.cnf
+./DPLLMain additionalTests/t02_unsat_contradiction.cnf
+./DPLLMain additionalTests/t03_sat_unit_propagation_chain.cnf
+./DPLLMain additionalTests/t04_unsat_unit_propagation_to_empty_clause.cnf
+./DPLLMain additionalTests/t05_sat_requires_branching.cnf
+./DPLLMain additionalTests/t06_unsat_xor_style_all_cases_blocked.cnf
+./DPLLMain additionalTests/t07_edge_empty_clause_set.cnf
+./DPLLMain additionalTests/t08_edge_contains_empty_clause.cnf
+
+./DPLLMain additionalTests/e01_literal_out_of_range.cnf
+./DPLLMain additionalTests/e03_missing_zero_terminator.cnf
+./DPLLMain additionalTests/e04_bad_header.cnf

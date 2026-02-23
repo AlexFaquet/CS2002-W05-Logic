@@ -1,0 +1,4 @@
+c Needs branching: (x1 or x2) and (not x1 or not x2)
+p cnf 2 2
+1 2 0
+-1 -2 0
